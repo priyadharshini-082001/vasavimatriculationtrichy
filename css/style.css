@@ -2012,7 +2012,6 @@ grid-template-columns:1fr;
 
 .activity-header h1::after {
     content: "";
-    width: 80px;
     height: 4px;
     background: linear-gradient(90deg, #0d3b66, #00b4d8);
     display: block;
